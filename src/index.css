@@ -1,0 +1,85 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #F7F4EE;
+  --color-sheet: #FFFDF9;
+  --color-ink: #1C1B18;
+  --color-graphite: #646057;
+  --color-rule: #E5DFD3;
+  --color-rule-strong: #D4CCB9;
+  --color-burgundy: #9C3535;
+  --color-burgundy-hover: #822A2A;
+  --color-burgundy-tint: #F7ECEC;
+  --color-olive: #3F6A4B;
+  --color-olive-tint: #EDF4EF;
+  --color-amber: #B3741E;
+  --color-amber-tint: #FBF4E8;
+  --color-seal: #A63A3A;
+  --color-seal-tint: #F9EDED;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    outline-color: var(--color-burgundy);
+  }
+}
+
+/* Subtle custom scrollbars suited to warm paper */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D8D1C3;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BFB6A4;
+}
+
+/* KaTeX typography harmony with warm paper */
+.katex {
+  font-size: 1.04em;
+  color: #1C1B18;
+}
+
+.katex-display {
+  margin: 0.9em 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.25rem 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

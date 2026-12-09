@@ -1,0 +1,6 @@
+{
+  "name": "Bancada",
+  "description": "Bancada local de resolução de fichas e preparação para frequências universitárias ao lado do teu vault Obsidian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
